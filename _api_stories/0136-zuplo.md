@@ -1,7 +1,7 @@
 ---
-title: 'MCP Gateways: Buy or Build Your Own?'
-link: https://zuplo.com/blog/mcp-gateway-buy-or-build/
-published: '2026-06-22'
+title: 'MCP Registry vs. MCP Gateway: What''s the Difference?'
+link: https://zuplo.com//blog/mcp-registry-vs-mcp-gateway
+published: '2026-07-06'
 provider: zuplo
 repo: https://github.com/api-evangelist/zuplo
 domain: zuplo.com

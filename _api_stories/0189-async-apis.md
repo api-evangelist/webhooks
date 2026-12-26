@@ -1,8 +1,8 @@
 ---
-title: 'Interview with Manuel Ottlik, Product Owner at HDI Global SE: Leveraging AsyncAPI
-  for Integration Transparency!'
-link: https://www.asyncapi.com/blog/hdi-global-interview?utm_source=rss
-published: '2025-01-20'
+title: 'Gravitee Returns as a Platinum Sponsor: Strengthening the AsyncAPI Ecosystem
+  Across 2025'
+link: https://www.asyncapi.com/blog/gravitee-sponsorship-2025?utm_source=rss
+published: '2025-07-28'
 provider: async-apis
 repo: https://github.com/api-evangelist/async-apis
 domain: www.asyncapi.com
